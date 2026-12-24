@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BuildDb>
+    <Tool>
+        <Name>linker</Name>
+        <Parent>
+            <Path>D:\EDS\Clients\Automotive\VTS\AIS-140\EGAS\2G_AIS\Firmware\STM32F0\New_HW\MAIN FW_ROI\Debug\Exe\EGAS_AIS140_Rev2.out</Path>
+            <Output>
+                <Path>D:\EDS\Clients\Automotive\VTS\AIS-140\EGAS\2G_AIS\Firmware\STM32F0\New_HW\MAIN FW_ROI\Debug\List\EGAS_AIS140_Rev2.map</Path>
+            </Output>
+        </Parent>
+        <Parent>
+            <Path>D:\EDS\Clients\VTS\AIS-140\EGAS\2G_AIS\Firmware\STM32F0\New_HW\MAIN FW_ROI\Debug\Exe\EGAS_AIS140_Rev2.out</Path>
+            <Output>
+                <Path>D:\EDS\Clients\VTS\AIS-140\EGAS\2G_AIS\Firmware\STM32F0\New_HW\MAIN FW_ROI\Debug\List\EGAS_AIS140_Rev2.map</Path>
+            </Output>
+        </Parent>
+    </Tool>
+</BuildDb>
